@@ -5,10 +5,8 @@ using UnityEngine;
 
 namespace Forge.World
 {
-    /// <summary>
-    /// Runs the level's goal: collect the Sigils -> the Great Door opens -> defeat the boss -> ring the Bell.
-    /// Shows the current objective in the top-right corner and a results screen at the end.
-    /// </summary>
+    // Runs the level's goal: collect the Sigils -> the Great Door opens -> defeat the boss -> ring the Bell
+    // Shows the current objective in the top-right corner and a results screen at the end.
     public class LevelObjective : MonoBehaviour
     {
         public static LevelObjective Instance { get; private set; }
@@ -40,7 +38,7 @@ namespace Forge.World
         private GUIStyle panelStyle, bigStyle, textStyle, centerStyle;
 
         public bool BellInRange { get; set; }
-        /// <summary>Set by tutorial lessons to replace the objective text while a lesson is active.</summary>
+        // Set by tutorial lessons to replace the objective text while a lesson is active
         public string LessonText { get; set; }
         public bool BossDefeated => bossDefeated;
         public bool IsComplete => complete;

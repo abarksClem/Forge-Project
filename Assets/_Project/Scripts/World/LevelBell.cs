@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace Forge.World
 {
-    /// <summary>The level's finish line. Appears after the boss dies; press Interact next to it to complete the level.</summary>
+    // The level's finish, appears after the boss dies
     public class LevelBell : MonoBehaviour
     {
         private PlayerHealth player;

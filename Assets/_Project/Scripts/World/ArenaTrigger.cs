@@ -5,11 +5,8 @@ using UnityEngine;
 
 namespace Forge.World
 {
-    /// <summary>
-    /// Ambush room. Walking in closes the gates and wakes the enemies.
-    /// Kill them all: the gates open, the reward appears, and the arena stays cleared.
-    /// Die inside: everything resets so you can try again.
-    /// </summary>
+
+    // Sets up an arena fight when the player enters the trigger. The arena is cleared when all enemies are dead, and the reward is spawned.
     public class ArenaTrigger : MonoBehaviour
     {
         private enum State { Idle, Active, Cleared }

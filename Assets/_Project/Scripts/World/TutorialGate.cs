@@ -5,10 +5,8 @@ using UnityEngine;
 
 namespace Forge.World
 {
-    /// <summary>
-    /// One tutorial lesson. Walking into the zone shows the instruction (and puts it in the
-    /// objective panel). The gate stays shut until the player actually does the thing.
-    /// </summary>
+    // One tutorial lesson. Walking into the zone shows the instruction (and puts it in the
+    // objective panel). The gate stays shut until the player actually does the thing.
     public class TutorialGate : MonoBehaviour
     {
         public enum Lesson { DefeatEnemies, Parry, Dodge, Heal, Rest }
@@ -74,11 +72,11 @@ namespace Forge.World
                         if (enemy != null && !enemy.IsDead) return false;
                     return true;
                 case Lesson.Parry:
-                    return combat != null && combat.RiposteReady;          // only true right after a parry
+                    return combat != null && combat.RiposteReady; // only true right after a parry
                 case Lesson.Dodge:
                     return controller != null && controller.IsDodging;
                 case Lesson.Heal:
-                    return health.Flasks < health.MaxFlasks;              // a flask was used
+                    return health.Flasks < health.MaxFlasks; // a flask was used
                 case Lesson.Rest:
                     return shrine != null && Shrine.Current == shrine;
                 default:

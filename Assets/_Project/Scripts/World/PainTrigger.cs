@@ -5,7 +5,7 @@ using UnityEngine;
 
 namespace Forge.World
 {
-    /// <summary>Thorns: hurts the player (not lethal on its own) so the tutorial can teach healing.</summary>
+    // Thorns hurts the player (not lethal on its own) so the tutorial can teach healing
     public class PainTrigger : MonoBehaviour
     {
         [SerializeField] private int damage = 35;
@@ -25,7 +25,7 @@ namespace Forge.World
         {
             var health = other.GetComponentInParent<PlayerHealth>();
             if (health == null || health.IsDead || Time.time - lastHit < cooldown) return;
-            if (health.Health <= damage) return; // never kills: this is a lesson, not a trap
+            if (health.Health <= damage) return; // never kills
 
             lastHit = Time.time;
             // Source just behind the player, so the knockback pushes them forward through the thorns.

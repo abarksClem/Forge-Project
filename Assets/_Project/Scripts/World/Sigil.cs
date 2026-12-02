@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace Forge.World
 {
-    /// <summary>Key item. Touch it to collect; LevelObjective counts it toward opening the Great Door.</summary>
+    // Key item. Touch it to collect
     public class Sigil : MonoBehaviour
     {
         [SerializeField] private string sigilName = "Sigil";

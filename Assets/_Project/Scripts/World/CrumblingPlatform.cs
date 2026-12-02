@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace Forge.World
 {
-    /// <summary>Shakes when you stand on it, collapses shortly after, and comes back a few seconds later.</summary>
+    // Shakes when you stand on it, collapses shortly after, and comes back a few seconds later
     [RequireComponent(typeof(Collider2D), typeof(SpriteRenderer))]
     public class CrumblingPlatform : MonoBehaviour
     {

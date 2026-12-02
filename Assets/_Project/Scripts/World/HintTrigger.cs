@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace Forge.World
 {
-    /// <summary>Signpost: shows a one-line hint when the player walks past.</summary>
+    // Signposts for the tutorial, shows a one-line hint when the player walks past
     public class HintTrigger : MonoBehaviour
     {
         [SerializeField, TextArea] private string text = "";
