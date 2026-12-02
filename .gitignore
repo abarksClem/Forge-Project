@@ -30,6 +30,7 @@
 *.mdb
 *.opendb
 *.VC.db
+*.meta
 
 # Debug symbols
 *.pidb.meta
