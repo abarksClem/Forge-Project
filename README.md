@@ -33,12 +33,19 @@ The project uses Unity's Input System. The current keyboard bindings include:
 | Action | Keyboard |
 
 | Move | W, A, S, D or arrow keys |
+
 | Jump | Space |
+
 | Attack | J |
+
 | Parry | K |
+
 | Interact | E |
+
 | Sprint | Left Shift |
+
 | Crouch | C |
+
 | Previous / Next | 1 / 2 |
 
 Some actions also have gamepad bindings set up. Controls may change as development continues.
